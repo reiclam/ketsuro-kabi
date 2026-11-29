@@ -1,0 +1,23 @@
+# AI結露カビ対策室
+
+> 窓の結露と押入れのカビに、住まいの条件別に答える専門メディア。賃貸は原状回復できる対策だけを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://ketsuro-kabi.reiclam.com/
+- https://ketsuro-kabi.reiclam.com/check/
+- https://ketsuro-kabi.reiclam.com/mado/
+- https://ketsuro-kabi.reiclam.com/oshiire/
+- https://ketsuro-kabi.reiclam.com/set/
+- https://ketsuro-kabi.reiclam.com/about/
+- https://ketsuro-kabi.reiclam.com/chintai-hidoi/ （賃貸で結露がひどい：原状回復の線引き・相談文例・費用負担）
+- https://ketsuro-kabi.reiclam.com/tape/ （結露テープ・断熱シート：貼れるガラス・熱割れ・糊残り）
+- https://ketsuro-kabi.reiclam.com/oshiire-kabi/ （押入れのカビ：原因5分類）
+- https://ketsuro-kabi.reiclam.com/joshitsuki/ （除湿機で結露対策：効く範囲と方式の選び方。冬はデシカント／ハイブリッドが軸）
+
+## キーワード対応（実測・aramakijake 2026-11-27）
+結露 対策 11,840／除湿シート 7,920（/oshiire/）／結露防止シート 7,920・断熱シート 窓 6,480・結露 テープ 384（/mado/・/tape/）／カビ 対策 部屋 2,880・押入れ カビ 576（/oshiire/・/oshiire-kabi/）／除湿機 結露 168（/joshitsuki/）／布団 カビ 防止 168（/oshiire/）／賃貸 結露 対策 136（入口ではなく条件分岐として使用）
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。
